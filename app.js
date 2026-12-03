@@ -7,7 +7,7 @@ const FAQ_ANSWERS = {
     cost: "The 44 kW AC dual-gun package is Rs. 5 lakh, the 120 kW DC dual-gun package is Rs. 30 lakh, and the 180 kW DC dual-gun package is Rs. 40 lakh, plus applicable GST. Prices for 22 kW AC single-gun and 60 kW DC dual-gun chargers are available on request. Installation scope and final configuration are confirmed in your site quotation.",
     roi: "The current model highlights profit potential up to roughly Rs. 1.5 lakh or more per month, with a smart royalty model that starts only after stronger monthly revenue is reached.",
     certifications: "Yes. The chargers are positioned as ARAI certified, weather protected, and built around BIS, CEA, and ISO aligned safety expectations.",
-    subsidies: "Government incentives may be available for eligible EV charging projects under applicable central and state schemes. Our team can help assess your site's eligibility and guide you through the relevant requirements and approval process. The level of support depends on the scheme, location and project category, and is subject to government approval and available funds. Subsidies are not guaranteed.",
+    subsidies: "Government incentives may be available for eligible EV charging projects under applicable central and state schemes. Our team can help assess your site's eligibility and guide you through the relevant requirements and approval process. The level of support depends on the scheme, location and project category, and is subject to government approval and available funds.",
     warranty: "The public site currently presents long-term warranty support, installation help, remote monitoring, and post-installation assistance as part of the package."
 };
 
