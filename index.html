@@ -11,7 +11,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <link rel="preload" href="assets/vendor/outfit/Outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="stylesheet" href="site.css?v=20261020-rights1">
+    <link rel="stylesheet" href="site.css?v=20261203-catalogue">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css">
 
@@ -332,34 +332,44 @@
             </div>
         </section>
 
-        <section class="section container">
-            <div class="grid-2">
+        <section class="section container" id="active-stations">
+            <div class="grid-2 stations-layout">
                 <div>
                     <img src="assets/stations/dhikuli-november-2026.jpg"
                         alt="INDR EV dual-connector charging station at Village Dhikuli, Ramnagar"
                         width="801" height="1133" loading="lazy" class="img-fluid">
                 </div>
-                <div style="padding-left:40px;">
+                <div class="station-list">
                     <h2 class="section-title" style="text-align:left; margin-bottom:20px;">Active Stations</h2>
                     <div class="card mb-3" style="padding: 20px;">
-                        <h4>Village Dhikuli, Ramnagar</h4>
-                        <p class="text-muted">60kW Dual Gun DC Fast Charging Station</p>
+                        <h3>The Chocolate Room</h3>
+                        <p class="text-muted">60 kW DC &middot; Dual Gun</p>
+                        <p class="station-address">Village Dhikuli, Ranikhet Road, Ramnagar, Uttarakhand 244715</p>
+                        <a class="text-link station-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=The+Chocolate+Room+Dhikuli+Ramnagar&amp;query_place_id=ChIJCwEl56kRCjkRojRMoNotqhA" target="_blank" rel="noopener noreferrer" aria-label="Open The Chocolate Room in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                     <div class="card mb-3" style="padding: 20px;">
-                        <h4>EVARA SPA & RESORT, Ramnagar</h4>
-                        <p class="text-muted">22kW AC Fast Charging Station</p>
+                        <h3>Evara Resort &amp; Spa</h3>
+                        <p class="text-muted">22 kW AC &middot; Single Gun</p>
+                        <p class="station-address">Village Bhalon, Patkote, Ramnagar, Uttarakhand 263159</p>
+                        <a class="text-link station-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Evara+Spa+and+Resort+Patkote&amp;query_place_id=ChIJzQtpnk0PCjkRHA6ENBztfw8" target="_blank" rel="noopener noreferrer" aria-label="Open Evara Resort and Spa in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                     <div class="card mb-3" style="padding: 20px;">
-                        <h4>Karnal</h4>
-                        <p class="text-muted">120 kW Charging Station</p>
+                        <h3>Indian Oil &middot; Veer Filling Station</h3>
+                        <p class="text-muted">120 kW DC &middot; Dual Gun</p>
+                        <p class="station-address">Bye Pass, next to Farm House, Baldi, Karnal, Haryana 132001</p>
+                        <a class="text-link station-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Veer+Filling+Station+Indian+Oil+Baldi+Karnal+132001" target="_blank" rel="noopener noreferrer" aria-label="Open Indian Oil Veer Filling Station in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                     <div class="card mb-3" style="padding: 20px;">
-                        <h4>Trinantara, Corbett</h4>
-                        <p class="text-muted">44 kW Charging Station</p>
+                        <h3>Trinantara Resort &amp; Spa</h3>
+                        <p class="text-muted">44 kW &middot; Dual Gun</p>
+                        <p class="station-address">Khempur Gebua Village, Jim Corbett, Uttarakhand 244715</p>
+                        <a class="text-link station-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Trinantara+Resort+and+Spa&amp;query_place_id=ChIJveTzDudtCjkRu8Fvj316i7M" target="_blank" rel="noopener noreferrer" aria-label="Open Trinantara Resort and Spa in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                     <div class="card mb-3" style="padding: 20px;">
-                        <h4>Valore Estate, Shimla, Himachal Pradesh</h4>
-                        <p class="text-muted">22 kW Single Gun Charging Station</p>
+                        <h3>Valdore Estate by Bright Ferns Global</h3>
+                        <p class="text-muted">22 kW &middot; Single Gun</p>
+                        <p class="station-address">Shimla, Himachal Pradesh</p>
+                        <a class="text-link station-map-link" href="https://goo.gl/maps/BtKLtMAEDnmWrc6T8?g_st=aw" target="_blank" rel="noopener noreferrer" aria-label="Open Valdore Estate by Bright Ferns Global in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                 </div>
             </div>
@@ -660,22 +670,28 @@
             <div class="card mb-5"
                 style="max-width:1000px; margin: 0 auto; padding: 40px; border-top: 4px solid var(--neon-green);">
                 <div class="text-center mb-5">
-                    <h2 class="section-title">Interactive Profit Calculator</h2>
-                    <p class="text-muted">Adjust the daily cars to see your potential earnings from a standard 60kW
-                        setup.</p>
+                    <h2 class="section-title">Illustrative Returns Calculator</h2>
+                    <p class="text-muted">Choose a charger and daily energy delivered to model returns at an assumed net margin of ₹10/kWh, using 30 operating days per month.</p>
                 </div>
 
+                <div class="form-group">
+                    <label for="calc-package">Charger package (excluding GST)</label>
+                    <select id="calc-package" class="form-control">
+                        <option value="44">44 kW AC &middot; ₹5 lakh</option>
+                        <option value="120">120 kW DC &middot; ₹30 lakh</option>
+                        <option value="180">180 kW DC &middot; ₹40 lakh</option>
+                    </select>
+                </div>
                 <div class="mb-5">
                     <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:15px;">
-                        <span style="font-weight:600; font-size:1.1rem; color:#fff;">Daily Cars Charging:</span>
-                        <span id="calc-cars-val" style="font-size:1.5rem; font-weight:700; color:var(--neon-green);">5
-                            cars</span>
+                        <label for="calc-energy" style="font-weight:600; color:#fff;">Daily energy delivered:</label>
+                        <span id="calc-energy-val" style="font-weight:700; color:var(--neon-green);">70 kWh</span>
                     </div>
-                    <input type="range" id="calc-cars" min="5" max="50" value="5" step="1" class="custom-slider">
+                    <input type="range" id="calc-energy" min="10" max="1000" value="70" step="10" class="custom-slider">
                     <div
                         style="display:flex; justify-content:space-between; margin-top:5px; color:var(--text-muted); font-size:0.9rem;">
-                        <span>5 cars</span>
-                        <span>50 cars</span>
+                        <span>10 kWh</span>
+                        <span id="calc-energy-max">1,000 kWh</span>
                     </div>
                 </div>
 
@@ -683,32 +699,32 @@
                     class="text-center">
                     <div
                         style="background:rgba(57, 255, 20, 0.05); border:1px solid rgba(57, 255, 20, 0.3); padding:20px; border-radius:12px;">
-                        <h2 id="calc-daily" style="color:#39ff14;">₹1,800</h2>
-                        <p class="text-muted" style="margin-top:5px;">Daily Profit</p>
+                        <h2 id="calc-daily" style="color:#39ff14;">₹700</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Daily Margin</p>
                     </div>
                     <div
                         style="background:rgba(255, 255, 255, 0.02); border:1px solid rgba(255, 255, 255, 0.1); padding:20px; border-radius:12px;">
-                        <h2 id="calc-monthly" style="color:#fff;">₹54,000</h2>
-                        <p class="text-muted" style="margin-top:5px;">Monthly Profit</p>
+                        <h2 id="calc-monthly" style="color:#fff;">₹21,000</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Monthly Margin</p>
                     </div>
                     <div
                         style="background:rgba(255, 255, 255, 0.02); border:1px solid rgba(255, 255, 255, 0.1); padding:20px; border-radius:12px;">
-                        <h2 id="calc-yearly" style="color:#fff;">₹6,57,000</h2>
-                        <p class="text-muted" style="margin-top:5px;">Yearly Profit</p>
+                        <h2 id="calc-yearly" style="color:#fff;">₹2,52,000</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Yearly Margin</p>
                     </div>
                     <div
                         style="background:rgba(57, 255, 20, 0.1); border:1px solid rgba(57, 255, 20, 0.5); padding:20px; border-radius:12px;">
-                        <h2 id="calc-roi" style="color:#39ff14;">44%</h2>
-                        <p class="text-muted" style="margin-top:5px;">ROI per year</p>
+                        <h2 id="calc-roi" style="color:#39ff14;">50%</h2>
+                        <p class="text-muted" style="margin-top:5px;">Simple Annual Return</p>
                     </div>
                 </div>
 
                 <div class="text-center mb-1">
                     <span id="calc-breakeven" class="badge"
                         style="font-size:1rem; padding:10px 20px; background:rgba(0,0,0,0.5); border:1px solid var(--neon-green); color:#fff; font-weight:400; letter-spacing:0;"><i
-                            class="fas fa-check-circle" style="color:#39ff14; margin-right:8px;"></i> Break-even in 28
-                        months at current rate</span>
+                            class="fas fa-check-circle" style="color:#39ff14; margin-right:8px;"></i> Illustrative simple payback: 24 months</span>
                 </div>
+                <p class="text-muted mt-3 calculator-note">Illustrative scenarios, not measured results or guaranteed earnings. Simple payback uses the selected list price and excludes GST, additional site/civil and power-connection costs, revenue sharing, financing and income tax. Actual payback may be longer and depends on location, traffic, tariff and uptime. Installation scope is confirmed in your quotation.</p>
             </div>
 
             <p class="text-center" style="font-size:1.3rem; margin-bottom:50px; font-weight:700;">⚡ Build the Future.
@@ -773,68 +789,74 @@
 
             <!-- Franchise Unit Economics Section -->
             <div class="text-center mb-5 mt-5">
-                <span class="badge mb-3">Clear Revenue Projections</span>
+                <span class="badge mb-3">Choose your charging setup</span>
                 <h2 class="section-title text-center">Franchise Model & Unit Economics</h2>
-                <p class="text-muted" style="max-width:800px; margin:0 auto; font-size:1.1rem;">Transparent, profitable
-                    business model built to maximize your ROI.</p>
+                <p class="text-muted" style="max-width:800px; margin:0 auto; font-size:1.1rem;">Charger pricing for hotels, resorts, highways and fleet hubs. All listed prices are exclusive of applicable GST. Final installation scope and commercial terms are confirmed in your site quotation.</p>
             </div>
 
             <!-- Global Economics Specs -->
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;"
                 class="mb-5 text-center">
                 <div class="card" style="padding:20px;">
-                    <p class="text-muted mb-1">60kW Investment</p>
-                    <h2 style="color:var(--neon-green);">₹15L+</h2>
-                    <p class="text-muted" style="font-size:0.85rem;">Starting package</p>
+                    <p class="text-muted mb-1">44 kW AC &middot; Dual Gun</p>
+                    <h2 style="color:var(--neon-green);">₹5 lakh</h2>
+                    <p class="text-muted" style="font-size:0.85rem;">+ applicable GST</p>
                 </div>
                 <div class="card" style="padding:20px;">
-                    <p class="text-muted mb-1">120kW Investment</p>
-                    <h2 style="color:var(--neon-green);">₹20L</h2>
-                    <p class="text-muted" style="font-size:0.85rem;">Premium package</p>
+                    <p class="text-muted mb-1">120 kW DC &middot; Dual Gun</p>
+                    <h2 style="color:var(--neon-green);">₹30 lakh</h2>
+                    <p class="text-muted" style="font-size:0.85rem;">+ applicable GST</p>
                 </div>
                 <div class="card" style="padding:20px;">
-                    <p class="text-muted mb-1">Selling Price</p>
-                    <h2 style="color:#fff;">₹22/kWh</h2>
-                    <p class="text-muted" style="font-size:0.85rem;">Competitive market rate</p>
+                    <p class="text-muted mb-1">180 kW DC &middot; Dual Gun</p>
+                    <h2 style="color:var(--neon-green);">₹40 lakh</h2>
+                    <p class="text-muted" style="font-size:0.85rem;">+ applicable GST</p>
                 </div>
                 <div class="card" style="padding:20px;">
-                    <p class="text-muted mb-1">Profit Margin</p>
-                    <h2 style="color:var(--neon-green);">₹12-14/kWh</h2>
-                    <p class="text-muted" style="font-size:0.85rem;">After all expenses</p>
+                    <p class="text-muted mb-1">Illustrative Net Margin</p>
+                    <h2 style="color:var(--neon-green);">₹10/kWh</h2>
+                    <p class="text-muted" style="font-size:0.85rem;">Planning assumption, not a guaranteed return</p>
                 </div>
             </div>
 
             <!-- Specific Package details -->
-            <div class="grid-2 mb-5 text-left" style="align-items:stretch;">
+            <div class="grid-3 mb-5 text-left franchise-packages" style="align-items:stretch;">
                 <div class="card" style="border-top:4px solid #fff;">
-                    <h3 class="mb-2">60kW Package</h3>
-                    <h2 style="color:var(--neon-green); margin-bottom:15px;">₹15 Lakh+</h2>
-                    <p class="text-muted mb-4">Perfect for small to medium locations.</p>
+                    <h3 class="mb-2">44 kW AC Package</h3>
+                    <h2 style="color:var(--neon-green); margin-bottom:15px;">₹5 lakh</h2>
+                    <p class="text-muted mb-4">+ applicable GST. Ideal for hotels, resorts, societies and offices.</p>
                     <ul class="text-muted" style="list-style:none;">
-                        <li class="mb-2"><i class="fas fa-bolt" style="color:#39ff14; margin-right:8px;"></i> 60kW DC
-                            Fast Charger</li>
-                        <li class="mb-2"><i class="fas fa-tools" style="color:#39ff14; margin-right:8px;"></i> Complete
-                            installation included</li>
-                        <li class="mb-2"><i class="fas fa-chart-bar" style="color:#39ff14; margin-right:8px;"></i>
-                            <strong>₹1 Lakh+ monthly potential</strong>
-                        </li>
+                        <li class="mb-2">Dual gun: 2 &times; 22 kW</li>
+                        <li class="mb-2">Charge two vehicles at once</li>
+                        <li class="mb-2">Commercial destination charging</li>
                     </ul>
                 </div>
 
                 <div class="card" style="border-top:4px solid var(--neon-green);">
-                    <h3 class="mb-2">120kW Package</h3>
-                    <h2 style="color:var(--neon-green); margin-bottom:15px;">₹20 Lakh</h2>
-                    <p class="text-muted mb-4">Ideal for high-traffic locations.</p>
+                    <h3 class="mb-2">120 kW DC Package</h3>
+                    <h2 style="color:var(--neon-green); margin-bottom:15px;">₹30 lakh</h2>
+                    <p class="text-muted mb-4">+ applicable GST. Ideal for highways, fuel stations and fleet hubs.</p>
                     <ul class="text-muted" style="list-style:none;">
-                        <li class="mb-2"><i class="fas fa-bolt" style="color:#39ff14; margin-right:8px;"></i> 120kW
-                            Ultra-Fast Charger</li>
-                        <li class="mb-2"><i class="fas fa-tools" style="color:#39ff14; margin-right:8px;"></i> Double
-                            charging capacity</li>
-                        <li class="mb-2"><i class="fas fa-chart-bar" style="color:#39ff14; margin-right:8px;"></i>
-                            <strong>₹2 Lakh+ monthly potential</strong>
-                        </li>
+                        <li class="mb-2">Dual gun: CCS2 + CCS2</li>
+                        <li class="mb-2">High-power fast charging</li>
+                        <li class="mb-2">Built for commercial charging hubs</li>
                     </ul>
                 </div>
+                <div class="card" style="border-top:4px solid var(--neon-green);">
+                    <h3 class="mb-2">180 kW DC Package</h3>
+                    <h2 style="color:var(--neon-green); margin-bottom:15px;">₹40 lakh</h2>
+                    <p class="text-muted mb-4">+ applicable GST. Ideal for expressways, large fleets and busy corridors.</p>
+                    <ul class="text-muted" style="list-style:none;">
+                        <li class="mb-2">Dual-gun configuration</li>
+                        <li class="mb-2">Ultra-fast flagship charger</li>
+                        <li class="mb-2">Designed for higher throughput</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card mb-5">
+                <h3 class="mb-3">Also available: price on request</h3>
+                <p class="text-muted">22 kW AC &middot; Single Gun for resorts and estates; 60 kW DC &middot; Dual Gun for cafes, hotels and city highways.</p>
+                <p class="text-muted mt-3">Final configuration, installation scope, warranty and taxes are confirmed in the site quotation. Charging speed depends on the vehicle. Revenue sharing and other commercial terms are agreed for each site.</p>
             </div>
 
             <!-- Government Benefits Section -->
@@ -882,22 +904,28 @@
             <div class="card mb-5"
                 style="max-width:1000px; margin: 0 auto; padding: 40px; border-top: 4px solid var(--neon-green);">
                 <div class="text-center mb-5">
-                    <h2 class="section-title">Interactive Profit Calculator</h2>
-                    <p class="text-muted">Adjust the daily cars to see your potential earnings from a standard 60kW
-                        Franchise setup.</p>
+                    <h2 class="section-title">Illustrative Returns Calculator</h2>
+                    <p class="text-muted">Choose a charger and daily energy delivered to model returns at an assumed net margin of ₹10/kWh, using 30 operating days per month.</p>
                 </div>
 
+                <div class="form-group">
+                    <label for="calc-package">Charger package (excluding GST)</label>
+                    <select id="calc-package" class="form-control">
+                        <option value="44">44 kW AC &middot; ₹5 lakh</option>
+                        <option value="120">120 kW DC &middot; ₹30 lakh</option>
+                        <option value="180">180 kW DC &middot; ₹40 lakh</option>
+                    </select>
+                </div>
                 <div class="mb-5">
                     <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:15px;">
-                        <span style="font-weight:600; font-size:1.1rem; color:#fff;">Daily Cars Charging:</span>
-                        <span id="calc-cars-val" style="font-size:1.5rem; font-weight:700; color:var(--neon-green);">5
-                            cars</span>
+                        <label for="calc-energy" style="font-weight:600; color:#fff;">Daily energy delivered:</label>
+                        <span id="calc-energy-val" style="font-weight:700; color:var(--neon-green);">70 kWh</span>
                     </div>
-                    <input type="range" id="calc-cars" min="5" max="50" value="5" step="1" class="custom-slider">
+                    <input type="range" id="calc-energy" min="10" max="1000" value="70" step="10" class="custom-slider">
                     <div
                         style="display:flex; justify-content:space-between; margin-top:5px; color:var(--text-muted); font-size:0.9rem;">
-                        <span>5 cars</span>
-                        <span>50 cars</span>
+                        <span>10 kWh</span>
+                        <span id="calc-energy-max">1,000 kWh</span>
                     </div>
                 </div>
 
@@ -905,32 +933,32 @@
                     class="text-center">
                     <div
                         style="background:rgba(57, 255, 20, 0.05); border:1px solid rgba(57, 255, 20, 0.3); padding:20px; border-radius:12px;">
-                        <h2 id="calc-daily" style="color:#39ff14;">₹1,800</h2>
-                        <p class="text-muted" style="margin-top:5px;">Daily Profit</p>
+                        <h2 id="calc-daily" style="color:#39ff14;">₹700</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Daily Margin</p>
                     </div>
                     <div
                         style="background:rgba(255, 255, 255, 0.02); border:1px solid rgba(255, 255, 255, 0.1); padding:20px; border-radius:12px;">
-                        <h2 id="calc-monthly" style="color:#fff;">₹54,000</h2>
-                        <p class="text-muted" style="margin-top:5px;">Monthly Profit</p>
+                        <h2 id="calc-monthly" style="color:#fff;">₹21,000</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Monthly Margin</p>
                     </div>
                     <div
                         style="background:rgba(255, 255, 255, 0.02); border:1px solid rgba(255, 255, 255, 0.1); padding:20px; border-radius:12px;">
-                        <h2 id="calc-yearly" style="color:#fff;">₹6,57,000</h2>
-                        <p class="text-muted" style="margin-top:5px;">Yearly Profit</p>
+                        <h2 id="calc-yearly" style="color:#fff;">₹2,52,000</h2>
+                        <p class="text-muted" style="margin-top:5px;">Illustrative Yearly Margin</p>
                     </div>
                     <div
                         style="background:rgba(57, 255, 20, 0.1); border:1px solid rgba(57, 255, 20, 0.5); padding:20px; border-radius:12px;">
-                        <h2 id="calc-roi" style="color:#39ff14;">44%</h2>
-                        <p class="text-muted" style="margin-top:5px;">ROI per year</p>
+                        <h2 id="calc-roi" style="color:#39ff14;">50%</h2>
+                        <p class="text-muted" style="margin-top:5px;">Simple Annual Return</p>
                     </div>
                 </div>
 
                 <div class="text-center mb-1">
                     <span id="calc-breakeven" class="badge"
                         style="font-size:1rem; padding:10px 20px; background:rgba(0,0,0,0.5); border:1px solid var(--neon-green); color:#fff; font-weight:400; letter-spacing:0;"><i
-                            class="fas fa-check-circle" style="color:#39ff14; margin-right:8px;"></i> Break-even in 28
-                        months at current rate</span>
+                            class="fas fa-check-circle" style="color:#39ff14; margin-right:8px;"></i> Illustrative simple payback: 24 months</span>
                 </div>
+                <p class="text-muted mt-3 calculator-note">Illustrative scenarios, not measured results or guaranteed earnings. Simple payback uses the selected list price and excludes GST, additional site/civil and power-connection costs, revenue sharing, financing and income tax. Actual payback may be longer and depends on location, traffic, tariff and uptime. Installation scope is confirmed in your quotation.</p>
             </div>
 
             <p class="text-center" style="font-size:1.3rem; margin-bottom:50px; font-weight:700;">⚡ Build the Future.
@@ -1075,9 +1103,7 @@
                     <div class="card">
                         <h4 style="color:var(--neon-green); margin-bottom:10px;">What is the Franchise Investment cost?
                         </h4>
-                        <p class="text-muted">Our standard 60kW fast charger package starts at ₹15 Lakh, and our 120kW
-                            package starts at ₹22 Lakh. A standard highly-inclusive setup normally represents a total
-                            capital investment of around ₹18 Lakhs.</p>
+                        <p class="text-muted">The 44 kW AC dual-gun package is ₹5 lakh, the 120 kW DC dual-gun package is ₹30 lakh, and the 180 kW DC dual-gun package is ₹40 lakh, plus applicable GST. The 22 kW AC single-gun and 60 kW DC dual-gun options are priced on request. Final configuration and installation scope are confirmed in your site quotation.</p>
                     </div>
                     <div class="card">
                         <h4 style="color:var(--neon-green); margin-bottom:10px;">What is the ROI / Revenue model?</h4>
@@ -1104,7 +1130,7 @@
         </section>
     </template>
 
-    <script src="app.js?v=20261020-rights1"></script>
+    <script src="app.js?v=20261203-catalogue"></script>
 </body>
 
 </html>

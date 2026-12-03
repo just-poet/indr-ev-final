@@ -32,6 +32,26 @@ and bundled notices after editing the site.
 
 Run `node scripts/preview.cjs` to preview at http://localhost:4173.
 
+## December 2026 Catalogue Update
+
+Franchise list prices: 44 kW AC dual gun Rs. 5 lakh; 120 kW DC dual gun Rs. 30
+lakh; 180 kW DC dual gun Rs. 40 lakh. Applicable GST is additional. Prices for
+22 kW AC single gun and 60 kW DC dual gun are on request. The owner corrected the
+catalogue's printed Rs. 35 lakh 180 kW price to Rs. 40 lakh.
+
+Active station names, addresses and four Google Maps URLs follow the owner-supplied
+catalogue. The Valdore Estate by Bright Ferns Global Google Maps URL was supplied
+separately by the owner. These are external links, not embedded Google map assets.
+
+Both host and franchise calculators use the selected list price, an illustrative
+Rs. 10/kWh net margin and 30 days/month. Default energy figures are editable
+examples, not forecasts: 70 kWh for 44 kW, 420 kWh for 120 kW, and 490 kWh for
+180 kW, matching the catalogue's base energy scenarios. The 180 kW example uses
+the owner's Rs. 40 lakh price and therefore shows 28 months simple payback. The
+displayed simple payback excludes GST, additional site/civil and power-connection
+costs, revenue sharing, financing and income tax, as described beside the calculator.
+Run `node scripts/test-franchise-calculator.cjs` to check the pricing calculations.
+
 ## Delhi Map Background
 
 The background is a self-hosted vector map generated from OpenStreetMap data.

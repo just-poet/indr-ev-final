@@ -4,7 +4,7 @@ const FAQ_ANSWERS = {
     land: "Our biggest USP is that we can provide prime highway land along with the charging setup, so you do not need to own property to start a franchise conversation.",
     chargers: "We offer AC chargers from 7.4 kW to 22 kW and DC fast chargers from 30 kW up to 240 kW with single and dual gun configurations.",
     host: "We work with commercial property owners, hotel and restaurant operators, mall spaces, and highway landowners with accessible parking locations.",
-    cost: "The standard 60 kW fast charger package starts around Rs. 15 lakh, while higher-capacity packages scale upward based on site and hardware requirements.",
+    cost: "The 44 kW AC dual-gun package is Rs. 5 lakh, the 120 kW DC dual-gun package is Rs. 30 lakh, and the 180 kW DC dual-gun package is Rs. 40 lakh, plus applicable GST. Prices for 22 kW AC single-gun and 60 kW DC dual-gun chargers are available on request. Installation scope and final configuration are confirmed in your site quotation.",
     roi: "The current model highlights profit potential up to roughly Rs. 1.5 lakh or more per month, with a smart royalty model that starts only after stronger monthly revenue is reached.",
     certifications: "Yes. The chargers are positioned as ARAI certified, weather protected, and built around BIS, CEA, and ISO aligned safety expectations.",
     subsidies: "Yes. The company messaging states support for claiming FAME-linked incentives and for navigating approvals where programs are applicable.",
@@ -163,15 +163,20 @@ function initEcoCalculator() {
 }
 
 function initProfitCalculator() {
-    const carsSlider = document.getElementById("calc-cars");
+    const energySlider = document.getElementById("calc-energy");
+    const packageSelect = document.getElementById("calc-package");
 
-    if (!carsSlider) {
+    if (!energySlider || !packageSelect) {
         return;
     }
 
-    carsSlider.setAttribute("aria-label", "Cars charged per day");
-
-    const carsValue = document.getElementById("calc-cars-val");
+    const packages = {
+        "44": { investment: 500000, dailyEnergy: 70, maxEnergy: 1000 },
+        "120": { investment: 3000000, dailyEnergy: 420, maxEnergy: 2800 },
+        "180": { investment: 4000000, dailyEnergy: 490, maxEnergy: 4300 }
+    };
+    const energyValue = document.getElementById("calc-energy-val");
+    const energyMax = document.getElementById("calc-energy-max");
     const dailyValue = document.getElementById("calc-daily");
     const monthlyValue = document.getElementById("calc-monthly");
     const yearlyValue = document.getElementById("calc-yearly");
@@ -179,24 +184,33 @@ function initProfitCalculator() {
     const breakevenValue = document.getElementById("calc-breakeven");
 
     const render = () => {
-        const cars = Number(carsSlider.value);
-        const dailyProfit = cars * 360;
+        const selectedPackage = packages[packageSelect.value];
+        const energy = Number(energySlider.value);
+        const dailyProfit = energy * 10;
         const monthlyProfit = dailyProfit * 30;
-        const yearlyProfit = dailyProfit * 365;
-        const investment = 1500000;
+        const yearlyProfit = monthlyProfit * 12;
+        const investment = selectedPackage.investment;
         const roi = (yearlyProfit / investment) * 100;
         const breakEvenMonths = Math.max(1, Math.ceil(investment / monthlyProfit));
 
-        carsValue.textContent = `${cars} cars`;
+        energyValue.textContent = `${energy.toLocaleString("en-IN")} kWh`;
         dailyValue.textContent = formatCurrency(dailyProfit);
         monthlyValue.textContent = formatCurrency(monthlyProfit);
         yearlyValue.textContent = formatCurrency(yearlyProfit);
         roiValue.textContent = `${Math.round(roi)}%`;
-        breakevenValue.innerHTML = `<i class="fas fa-check-circle" style="color:#39ff14; margin-right:8px;"></i> Break-even in ${breakEvenMonths} months at current rate`;
+        breakevenValue.textContent = `Illustrative simple payback: ${breakEvenMonths} months`;
     };
 
-    carsSlider.addEventListener("input", render);
-    render();
+    const selectPackage = () => {
+        const selectedPackage = packages[packageSelect.value];
+        energySlider.max = String(selectedPackage.maxEnergy);
+        energySlider.value = String(selectedPackage.dailyEnergy);
+        energyMax.textContent = `${selectedPackage.maxEnergy.toLocaleString("en-IN")} kWh`;
+        render();
+    };
+    energySlider.addEventListener("input", render);
+    packageSelect.addEventListener("change", selectPackage);
+    selectPackage();
 }
 
 function initChatbot() {
