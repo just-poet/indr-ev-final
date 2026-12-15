@@ -96,10 +96,6 @@ function renderRoute() {
     const template = document.getElementById(`tmpl-${route}`) || document.getElementById("tmpl-home");
 
     appContent.innerHTML = template ? template.innerHTML : "";
-    const achievementsPreview = appContent.querySelector("[data-achievements-preview]");
-    if (achievementsPreview) {
-        achievementsPreview.append(document.getElementById("tmpl-achievements").content.cloneNode(true));
-    }
     appContent.dataset.route = route;
     const title = route === "home" ? "Premium Charging Network" : route === "partners" ? "Our Partners" : route === "legal" ? "Credits & Privacy" : route.charAt(0).toUpperCase() + route.slice(1);
     document.title = `INDR EV | ${title}`;
