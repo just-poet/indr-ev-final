@@ -11,7 +11,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <link rel="preload" href="assets/vendor/outfit/Outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="stylesheet" href="site.css?v=20261203-catalogue">
+    <link rel="stylesheet" href="site.css?v=20261215-achievements">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css">
 
@@ -64,7 +64,8 @@
                 <a href="#solutions" class="text-white" style="display:block; margin-bottom:10px;">Solutions</a>
                 <a href="#host" class="text-white" style="display:block; margin-bottom:10px;">Host a Charger</a>
                 <a href="#franchise" class="text-white" style="display:block; margin-bottom:10px;">Franchise</a>
-                <a href="#partners" class="text-white" style="display:block;">Our Partners</a>
+                <a href="#partners" class="text-white" style="display:block; margin-bottom:10px;">Our Partners</a>
+                <a href="#achievements" class="text-white" style="display:block;">Achievements</a>
             </div>
             <div>
                 <h3>Contact</h3>
@@ -332,6 +333,8 @@
             </div>
         </section>
 
+        <div data-achievements-preview></div>
+
         <section class="section container" id="active-stations">
             <div class="grid-2 stations-layout">
                 <div>
@@ -372,6 +375,45 @@
                         <a class="text-link station-map-link" href="https://goo.gl/maps/BtKLtMAEDnmWrc6T8?g_st=aw" target="_blank" rel="noopener noreferrer" aria-label="Open Valdore Estate by Bright Ferns Global in Google Maps">Open in Google Maps <span aria-hidden="true">&#8599;</span></a>
                     </div>
                 </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="tmpl-achievements">
+        <section class="section achievements-section" aria-labelledby="achievements-title">
+            <div class="container">
+                <div class="section-heading-row">
+                    <div><span class="eyebrow">Moments along our journey</span><h2 id="achievements-title">Achievements &amp; Recognition</h2></div>
+                    <p class="text-muted">A look at the milestones,<br>conversations and recognition along the way.</p>
+                </div>
+                <p class="text-muted mb-4">Explore our gallery of award presentations, public conversations and memorable meetings. Select a photo to view it in full.</p>
+                <div class="achievements-grid">
+                    <figure class="achievement-card achievement-wide">
+                        <a href="assets/achievements/gsea-recognition.jpg" target="_blank" rel="noopener" aria-label="View GSEA award presentation photo"><img src="assets/achievements/gsea-recognition.jpg" alt="Group at the GSEA Punjab finals holding a second runner-up presentation cheque" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">Entrepreneurship</span><h3>GSEA Punjab Finals</h3><p>A second runner-up recognition at the Global Student Entrepreneur Awards Punjab finals.</p></figcaption>
+                    </figure>
+                    <figure class="achievement-card">
+                        <a href="assets/achievements/cowe-memento.jpg" target="_blank" rel="noopener" aria-label="View COWE recognition memento"><img src="assets/achievements/cowe-memento.jpg" alt="COWE memento inscribed with Rounak Kapoor, Green Cab, Bharat Mandapam, Delhi, dated 15 July 2025" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">Recognition</span><h3>COWE Felicitation</h3><p>A memento recognising Rounak Kapoor, inscribed at Bharat Mandapam, Delhi, on 15 July 2025.</p></figcaption>
+                    </figure>
+                    <figure class="achievement-card">
+                        <a href="assets/achievements/aaj-tak-discussion.jpg" target="_blank" rel="noopener" aria-label="View Aaj Tak discussion photo"><img src="assets/achievements/aaj-tak-discussion.jpg" alt="Television image of an Aaj Tak discussion with an audience member speaking into a microphone" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">Public conversations</span><h3>Aaj Tak Discussion</h3><p>A moment from a televised audience discussion on Aaj Tak.</p></figcaption>
+                    </figure>
+                    <figure class="achievement-card">
+                        <a href="assets/achievements/felicitation-ceremony.jpg" target="_blank" rel="noopener" aria-label="View felicitation ceremony photo"><img src="assets/achievements/felicitation-ceremony.jpg" alt="Group posing with a recognition memento at a felicitation ceremony" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">Milestones</span><h3>A Moment of Recognition</h3><p>Celebrating a felicitation with fellow participants and guests.</p></figcaption>
+                    </figure>
+                    <figure class="achievement-card">
+                        <a href="assets/achievements/municipal-visit.jpg" target="_blank" rel="noopener" aria-label="View municipal office visit photo"><img src="assets/achievements/municipal-visit.jpg" alt="Two people posing during a visit to a Municipal Corporation of Delhi office" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">Meetings</span><h3>Municipal Office Visit</h3><p>A memorable meeting at a Municipal Corporation of Delhi office.</p></figcaption>
+                    </figure>
+                    <figure class="achievement-card">
+                        <a href="assets/achievements/aaj-tak-audience.jpg" target="_blank" rel="noopener" aria-label="View Aaj Tak audience participation photo"><img src="assets/achievements/aaj-tak-audience.jpg" alt="Television image showing an audience member participating in an Aaj Tak discussion" loading="lazy"></a>
+                        <figcaption><span class="eyebrow">In the conversation</span><h3>Sharing a Perspective</h3><p>Another moment of audience participation from the televised discussion.</p></figcaption>
+                    </figure>
+                </div>
+                <p class="achievement-note text-muted mt-4">Personal milestones and photographs shared by our team. Event participation, media appearances and meetings do not imply endorsement of INDR EV by any broadcaster, organisation or public official.</p>
             </div>
         </section>
     </template>
@@ -1130,7 +1172,7 @@
         </section>
     </template>
 
-    <script src="app.js?v=20261203-subsidy2"></script>
+    <script src="app.js?v=20261215-achievements"></script>
 </body>
 
 </html>

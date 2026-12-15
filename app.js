@@ -1,4 +1,4 @@
-const VALID_ROUTES = new Set(["home", "about", "solutions", "host", "franchise", "partners", "faq", "legal"]);
+const VALID_ROUTES = new Set(["home", "about", "solutions", "host", "franchise", "partners", "achievements", "faq", "legal"]);
 
 const FAQ_ANSWERS = {
     land: "Our biggest USP is that we can provide prime highway land along with the charging setup, so you do not need to own property to start a franchise conversation.",
@@ -96,6 +96,10 @@ function renderRoute() {
     const template = document.getElementById(`tmpl-${route}`) || document.getElementById("tmpl-home");
 
     appContent.innerHTML = template ? template.innerHTML : "";
+    const achievementsPreview = appContent.querySelector("[data-achievements-preview]");
+    if (achievementsPreview) {
+        achievementsPreview.append(document.getElementById("tmpl-achievements").content.cloneNode(true));
+    }
     appContent.dataset.route = route;
     const title = route === "home" ? "Premium Charging Network" : route === "partners" ? "Our Partners" : route === "legal" ? "Credits & Privacy" : route.charAt(0).toUpperCase() + route.slice(1);
     document.title = `INDR EV | ${title}`;
