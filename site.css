@@ -70,6 +70,9 @@ p { text-wrap: pretty; }
 .achievement-card figcaption { padding: 24px; }
 .achievement-card h3 { font-size: 1.2rem; margin: 10px 0; }
 .achievement-card p { font-size: .9rem; color: var(--text-muted); }
+.achievement-card .achievement-person { margin: 18px 0; padding-left: 14px; border-left: 3px solid var(--neon-green); }
+.achievement-person strong { display: block; color: var(--neon-green); font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; }
+.achievement-person span { display: block; margin-top: 8px; color: #fff; font-size: .85rem; line-height: 1.5; }
 .achievement-wide { grid-column: span 2; }
 .achievement-wide img { height: 350px; }
 .achievement-note { font-size: .78rem; max-width: 900px; }
