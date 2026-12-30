@@ -11,7 +11,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <link rel="preload" href="assets/vendor/outfit/Outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="stylesheet" href="site.css?v=20261219-achievement-names">
+    <link rel="stylesheet" href="site.css?v=franchise27">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/solid.min.css">
 
@@ -124,6 +124,7 @@
             </div>
         </section>
 
+        <div class="container" data-intake></div>
         <section class="section bg-sec stats-section">
             <div class="container">
                 <div class="grid-4 text-center stats-grid"
@@ -793,6 +794,7 @@
                     charging franchise and become a part of India’s fastest-growing infrastructure sector.</p>
             </div>
 
+            <div data-intake></div>
             <!-- Turnkey Highway Land USP Section -->
             <div class="card mb-5 text-center"
                 style="max-width:1000px; margin: 50px auto; padding: 40px; border: 2px solid var(--neon-green); background: linear-gradient(145deg, rgba(57,255,20,0.05), rgba(0,0,0,0.8));">
@@ -1173,7 +1175,24 @@
         </section>
     </template>
 
-    <script src="app.js?v=20261215-achievements-page"></script>
+    <template id="intake-banner">
+        <aside class="intake" aria-label="Franchise applications">
+            <div>
+                <span class="eyebrow">Franchise applications</span>
+                <h3>1 Jan – 1 Feb 2027</h3>
+                <small>Open through 11:59 pm IST on 1 February</small>
+            </div>
+            <div>
+                <b data-phase></b>
+                <div class="intake-clock" role="timer">
+                    <span><strong></strong>Days</span><span><strong></strong>Hours</span>
+                    <span><strong></strong>Min</span><span><strong></strong>Sec</span>
+                </div>
+            </div>
+            <a class="btn btn-primary" href="mailto:info@indrev.in?subject=Franchise%20enquiry">Enquire now</a>
+        </aside>
+    </template>
+    <script src="app.js?v=franchise27"></script>
 </body>
 
 </html>

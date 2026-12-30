@@ -1,3 +1,40 @@
+let intakeTimer;
+function showIntake(root) {
+    clearInterval(intakeTimer);
+    const slot = root.querySelector("[data-intake]");
+    if (!slot) return;
+    const start = Date.parse("2027-01-01T00:00:00+05:30");
+    const end = Date.parse("2027-02-02T00:00:00+05:30");
+    slot.append(document.getElementById("intake-banner").content.cloneNode(true));
+    const digits = slot.querySelectorAll("strong");
+    const label = slot.querySelector("[data-phase]");
+    const link = slot.querySelector("a");
+    function tick() {
+        const now = Date.now();
+        if (now >= end) {
+            clearInterval(intakeTimer);
+            slot.replaceChildren();
+            return;
+        }
+        const open = now >= start;
+        if (label.textContent !== (open ? "Applications close in" : "Applications open in")) {
+            label.textContent = open ? "Applications close in" : "Applications open in";
+            if (open) {
+                link.textContent = "Apply by email";
+                link.href = "mailto:info@indrev.in?subject=Franchise%20application%202027&body=Name%3A%20%0ACity%3A%20%0APhone%3A%20";
+            }
+        }
+        const seconds = Math.ceil(((open ? end : start) - now) / 1000);
+        [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24,
+            Math.floor(seconds / 60) % 60, seconds % 60].forEach((value, i) => {
+            const next = String(value).padStart(2, "0");
+            if (digits[i].textContent !== next) digits[i].textContent = next;
+        });
+    }
+    intakeTimer = setInterval(tick, 1000);
+    tick();
+}
+
 const VALID_ROUTES = new Set(["home", "about", "solutions", "host", "franchise", "partners", "achievements", "faq", "legal"]);
 
 const FAQ_ANSWERS = {
@@ -97,6 +134,7 @@ function renderRoute() {
 
     appContent.innerHTML = template ? template.innerHTML : "";
     appContent.dataset.route = route;
+    showIntake(appContent);
     const title = route === "home" ? "Premium Charging Network" : route === "partners" ? "Our Partners" : route === "legal" ? "Credits & Privacy" : route.charAt(0).toUpperCase() + route.slice(1);
     document.title = `INDR EV | ${title}`;
     appContent.querySelectorAll("img:not([alt])").forEach((image) => {
